@@ -9,4 +9,4 @@ pip install -r requirements.txt
 After successful installation execute the following commands:
 
 python manage.py migrate
-python manage.py runserver
+python manage.py runserver  ### [google.com](Google)
