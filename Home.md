@@ -1,4 +1,4 @@
-Download the files from this repo
+****Download the files from this repo
 
 Change the directory to the folder where you downloaded files
 
@@ -9,4 +9,4 @@ pip install -r requirements.txt
 After successful installation execute the following commands:
 
 python manage.py migrate
-python manage.py runserver  ### [google.com](Google)
+python manage.py runserver  **### [google.com](Google)**
