@@ -1,12 +1,2 @@
-****Download the files from this repo
 
-Change the directory to the folder where you downloaded files
-
-For installing required packages, execute the following command in terminal:
-
-pip install -r requirements.txt
-
-After successful installation execute the following commands:
-
-python manage.py migrate
-python manage.py runserver  **### [google.com](Google)**
+![FES](https://camo.githubusercontent.com/0690491500d4e88d494f5835491162c47499e76a76f630ebe4522741635f356a/68747470733a2f2f696d6167652e6962622e636f2f6346354436562f73637265656e636170747572652d6c6f63616c686f73742d383038312d323031382d31302d32382d31342d33332d34372e706e67)
